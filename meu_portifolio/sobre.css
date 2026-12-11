@@ -67,6 +67,7 @@
 }
 
 .Github{
+   
     color: blueviolet;
   display: inline-block;
             background-color: #ff00dd;
@@ -81,6 +82,7 @@
             transition: all 0.10s ease;
 }
 .Github:hover{
+   
     background-color: #eba3f5;
             transform: translateY(-3px);
 }

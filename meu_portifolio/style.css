@@ -34,3 +34,35 @@ body{
 }
 
 
+.eu{
+      margin: 10px;
+            width: 150px;
+            height: 150px;
+            animation: flutuar 3s ease-in-out infinite;
+        }
+
+         .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: auto;
+            background-color: blueviolet;
+            padding: 15px;
+            color: aliceblue;
+            border-bottom: 5px solid rgb(30, 13, 92);
+            border-radius: 15px;
+        }
+
+        @keyframes 
+        flutuar{
+        0%{
+            transform: translateX(0px);
+        }
+       
+        50%{
+            transform: translateX(19px);
+        }
+        100%{
+            transform: translateX(0px);
+        }
+}
